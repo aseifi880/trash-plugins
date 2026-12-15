@@ -1,3 +1,18 @@
 {
-
+"plugins": [
+    {
+      "id": "thermo_steam",
+      "name": "Steam Tables",
+      "description": "Saturated and superheated water/steam properties",
+      "version": "1.1.0",
+      "author": "Community Author",
+      "download_url": "https://example.org/releases/thermo_steam-1.1.0.zip",
+      "sha256": "<optional lowercase hex sha-256 digest>",
+      "min_app_version": "0.2.0",
+      "icon": "H2O",
+      "accent": "#0ea5e9",
+      "tags": ["thermodynamics", "steam", "engineering"],
+      "homepage": "https://github.com/example/thermo_steam"
+    }
+  ]
 }
